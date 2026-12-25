@@ -1,7 +1,6 @@
-0115_LabGear — Aplikasi Mobile Peminjaman & Inventaris Lab Informatika UMY
+*0115_LabGear — Aplikasi Mobile Peminjaman & Inventaris Lab Informatika UMY*
 
 Repository Aplikasi Mobile Proyek Akhir Pengembangan Aplikasi Mobile (PAM) 2026.
-Repository REST API: WapaTzy/0115_API_LabGear
 
 1. Identitas Mahasiswa & Proyek
 Nama Mahasiswa: Muhammad Wafa Rozanu
